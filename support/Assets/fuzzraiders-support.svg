@@ -53,7 +53,7 @@
   </g>
 
   <text x="1500" y="215" text-anchor="middle" class="title">
-  TCM Security — Capstone: Cap Write-Up
+  HACKTHEBOX — Support Write-Up
   </text>
 
   <!-- ================= BADGES ================= -->
@@ -76,7 +76,7 @@
   </g>
 
   <text x="420" y="470" class="label">CATEGORY</text>
-  <text x="420" y="530" class="value">Web Application</text>
+  <text x="420" y="530" class="value">Active directory</text>
 
   <!-- Difficulty Icon (Gauge) -->
   <g transform="translate(1120,410)">

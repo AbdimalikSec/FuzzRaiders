@@ -1,10 +1,11 @@
 <div align="center">
 
-![FuzzRaiders Member Card](./Assets/fuzzraiders-cap.svg)
+![FuzzRaiders Member Card](./Assets/fuzzraiders-support.svg)
 
 </div>
 
-## What is this machine
+## 📌 Overview
+
 
 Support is an easy-difficulty Windows Active Directory machine on HackTheBox. The entire attack chain begins from a single custom .NET binary sitting on an open SMB share. That one file contained hardcoded encrypted credentials, revealed the internal LDAP infrastructure, and gave us our first valid domain user. From there, careful LDAP enumeration exposed a password hidden in a user's `info` attribute, which led to a WinRM shell. Privilege escalation abused a GenericAll ACE held by the `support` user's group over the DC computer object, exploited via Resource-Based Constrained Delegation to land as SYSTEM.
 
